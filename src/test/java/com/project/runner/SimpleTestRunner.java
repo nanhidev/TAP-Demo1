@@ -13,21 +13,26 @@ package com.project.runner;
     public class TestRunner extends AbstractTestNGCucumberTests {
         
         @Test(priority = 0)
+        public void runBankingapplicationsutilizeae() {
+            runCucumberFeature("src/test/resources/com/TAP-Demo1/features/BankingApplicationsUtilizeAe.feature");
+        }
+    
+    @Test(priority = 1)
         public void runManagerolesinusermanagement() {
             runCucumberFeature("src/test/resources/com/TAP-Demo1/features/ManageRolesInUserManagement.feature");
         }
     
-    @Test(priority = 1)
+    @Test(priority = 2)
         public void runLoginscreenforrecruiters() {
             runCucumberFeature("src/test/resources/com/TAP-Demo1/features/LoginScreenForRecruiters.feature");
         }
     
-    @Test(priority = 2)
+    @Test(priority = 3)
         public void runSheet1() {
             runCucumberFeature("src/test/resources/com/TAP-Demo1/features/Sheet1.feature");
         }
     
-    @Test(priority = 3)
+    @Test(priority = 4)
         public void runDashboardnavigationandexport() {
             runCucumberFeature("src/test/resources/com/TAP-Demo1/features/DashboardNavigationAndExport.feature");
         }
