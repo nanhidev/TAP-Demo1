@@ -1,0 +1,5 @@
+{
+  "project_id": "a5ea85c0-6027-4d79-bb16-89818b862a11",
+  "tap_api_url": "",
+  "note": "Used by fetch-credentials.js to pull credentials from TAP backend"
+}
